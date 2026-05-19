@@ -47,7 +47,7 @@ export const FeldsherRole = () => {
             <div className="rounded-3xl overflow-hidden shadow-xl aspect-[4/3] relative hidden lg:block">
               <div className="absolute inset-0 bg-blue-900/10 z-10"></div>
               <ImageWithFallback 
-                src="https://images.unsplash.com/photo-1632053005736-6bd9cfc4daf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwZWRpYXRyaWNpYW4lMjBleGFtaW5pbmclMjBiYWJ5fGVufDF8fHx8MTc3ODY0ODczOHww&ixlib=rb-4.1.0&q=80&w=1080" 
+                src="/images/feldsher-patronage.png" 
                 alt="Осмотр ребенка" 
                 className="w-full h-full object-cover"
               />

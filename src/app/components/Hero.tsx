@@ -49,9 +49,9 @@ export const Hero = () => {
             <div className="relative rounded-3xl overflow-hidden shadow-2xl">
               <div className="absolute inset-0 bg-blue-900/10 z-10"></div>
               <ImageWithFallback 
-                src="https://images.unsplash.com/photo-1581093794344-ceee452ef300?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb3RoZXIlMjBob2xkaW5nJTIwaW5mYW50JTIwc29mdCUyMGxpZ2h0fGVufDF8fHx8MTc3ODY0ODczN3ww&ixlib=rb-4.1.0&q=80&w=1080" 
+                src="/images/hero-baby-care.png" 
                 alt="Мама с ребенком" 
-                className="w-full h-full object-cover object-center aspect-[4/3]"
+                className="w-full rounded-2xl shadow-lg"
               />
             </div>
           </motion.div>
