@@ -13,10 +13,15 @@ export const Footer = () => {
             </p>
           </div>
           
-          <button className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-xl font-medium transition-colors shadow-sm whitespace-nowrap">
+          <a
+            href="https://normativ.kontur.ru/document?moduleId=1&documentId=500364"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-blue-600 text-white hover:bg-blue-700 transition-colors"
+          >
             <FileText className="w-5 h-5" />
-            Открыть памятку для родителей
-          </button>
+              Открыть памятку для родителей
+          </a>
         </div>
         
         <div className="text-center text-sm text-gray-500 flex flex-col gap-2">
